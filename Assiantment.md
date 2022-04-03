@@ -1,4 +1,4 @@
-Q.1] Find the torque required by the motor to pull the mass m.
+### Q.1] Find the torque required by the motor to pull the mass m.
 
 Given Data : 
 
@@ -45,7 +45,7 @@ m is unknown,
 
   Therefore : Torque = 2.364 kg/cm
 
-Find the power requirements to run the equipment's given in the question.
+### Q.2] Find the power requirements to run the equipment's given in the question.
 
 1.] Three Servo Motors (Tower Pro SG-90).
 
